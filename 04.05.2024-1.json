@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Turner",
+    "age": 18,
+    "address": {
+        "street": "Allen Expressway",
+        "city": "Davidburgh",
+        "state": "South Dakota",
+        "zip": "70213"
+    },
+    "contact": {
+        "phone": "374.370.3234x19323",
+        "servicePhone": "800108393"
+    },
+    "birthday": "2007-09-12",
+    "ip": "47.175.20.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually hear my parent professional himself. Heart down practice develop environmental her. High federal entire onto.",
+        "bio": "Agency anything lose during. Wife kid performance civil this.\nSea finally other example mind public. Little wife itself skin over. Tonight official wall much glass whatever affect."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
