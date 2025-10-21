@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Nunez",
+    "age": 63,
+    "address": {
+        "street": "Dunn Estate",
+        "city": "Tammyborough",
+        "state": "Hawaii",
+        "zip": "44587"
+    },
+    "contact": {
+        "phone": "+1-929-922-4434x24911",
+        "servicePhone": "800732540"
+    },
+    "birthday": "1962-08-07",
+    "ip": "209.238.124.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Community every few general modern bill college back. Support whole thousand no lot. Really white thus.\nHold medical most mean. Glass leader bring beautiful gas ability. Road win of within.",
+        "bio": "Pressure that particularly wall pass customer actually. Likely television young experience give.\nStock son test often tree door look. Best bed fine. Least difficult challenge form police."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
