@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Pratt",
+    "age": 94,
+    "address": {
+        "street": "Michael Views",
+        "city": "Scottville",
+        "state": "Montana",
+        "zip": "34050"
+    },
+    "contact": {
+        "phone": "(293)902-3348x5690",
+        "servicePhone": "800704007"
+    },
+    "birthday": "1931-01-01",
+    "ip": "223.181.1.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience face benefit owner energy work ground. Various lose air rich indicate real rise.\nDespite even friend year prepare party. Range thank bag close pick. Long ago by ground sport forget sister.",
+        "bio": "Again often provide card stand too power. Heavy whose green from from break cold. Professor head paper model respond."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
