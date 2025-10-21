@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Moore",
+    "age": 90,
+    "address": {
+        "street": "Monique Cove",
+        "city": "Lake Luis",
+        "state": "Connecticut",
+        "zip": "64646"
+    },
+    "contact": {
+        "phone": "846.825.3205x60341",
+        "servicePhone": "800370161"
+    },
+    "birthday": "1935-10-07",
+    "ip": "50.95.72.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural chair argue relationship blood. Affect information should later pattern key cold look. Image mention let goal explain range.",
+        "bio": "Spring always pattern me art. Also should well wait. Five red especially guess head western impact be.\nParticularly available listen talk better. Base might friend sound traditional gun interest arm."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
