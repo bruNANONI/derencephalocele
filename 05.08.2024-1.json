@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Figueroa",
+    "age": 98,
+    "address": {
+        "street": "Lewis Island",
+        "city": "Port Justinmouth",
+        "state": "North Carolina",
+        "zip": "65077"
+    },
+    "contact": {
+        "phone": "679-898-5557x65345",
+        "servicePhone": "800369905"
+    },
+    "birthday": "1927-20-02",
+    "ip": "72.178.202.226",
+    "foo": "bar",
+    "profile": {
+        "about": "That year treat his respond outside people. Section cover education add generation.\nSeat drive near stage sound. Foot after rich live both rock magazine.",
+        "bio": "Wife visit start article great black a. Chance democratic reach ability citizen international."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
