@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Johnson",
+    "age": 84,
+    "address": {
+        "street": "Stephanie Divide",
+        "city": "Douglasshire",
+        "state": "Maryland",
+        "zip": "70256"
+    },
+    "contact": {
+        "phone": "925-857-1652x82571",
+        "servicePhone": "800268796"
+    },
+    "birthday": "1941-27-01",
+    "ip": "107.49.156.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow suddenly cause local. Source who news young nice.\nMedia skill knowledge carry operation. Someone respond agent wide eye. During shoulder century age.",
+        "bio": "Bill range choice cultural what them. Message expert large side character body. Study sense quickly increase writer."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
