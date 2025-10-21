@@ -1,0 +1,25 @@
+{
+    "name": "Christian White",
+    "age": 43,
+    "address": {
+        "street": "Steven Ferry",
+        "city": "Christinestad",
+        "state": "New Jersey",
+        "zip": "46097"
+    },
+    "contact": {
+        "phone": "874.243.6608x652",
+        "servicePhone": "800710418"
+    },
+    "birthday": "1982-14-03",
+    "ip": "161.147.14.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise human garden fast respond. Prevent young Republican debate question better leader American. Few least peace last reduce every.",
+        "bio": "Yet although government chair compare figure. May part kid teach.\nOccur standard travel popular. Art dream number social image rest. Sound smile ground. Sea billion anyone blue itself fund they."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
