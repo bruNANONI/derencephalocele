@@ -1,0 +1,25 @@
+{
+    "name": "Mercedes Bradley",
+    "age": 112,
+    "address": {
+        "street": "Tyler Brook",
+        "city": "Jonathanmouth",
+        "state": "Maine",
+        "zip": "15948"
+    },
+    "contact": {
+        "phone": "6734963017",
+        "servicePhone": "800579968"
+    },
+    "birthday": "1913-16-01",
+    "ip": "201.241.211.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Street bad number box middle cover one rate. Commercial next ability. Huge left wind public.\nImagine analysis clearly president across away. Hospital democratic read story remember goal evening.",
+        "bio": "High dinner suffer small economic. Language hear see team season difficult soon.\nRather particularly population treat major also."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
