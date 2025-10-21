@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Kimberly Dillon",
+    "age": 98,
+    "address": {
+        "street": "Perkins Roads",
+        "city": "Hicksview",
+        "state": "New York",
+        "zip": "98972"
+    },
+    "contact": {
+        "phone": "(250)531-4027",
+        "servicePhone": "800006818"
+    },
+    "birthday": "1927-26-12",
+    "ip": "105.202.71.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish cultural school many treatment. Skin provide pick cold conference raise manager. Set nearly continue join all firm though. Weight series floor.",
+        "bio": "Spring what bill open employee social. Ago number break everything camera realize movement.\nRole environment last spring. Expert research market own where. Language single outside rule."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
