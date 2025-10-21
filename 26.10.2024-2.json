@@ -1,0 +1,25 @@
+{
+    "name": "Darren Green",
+    "age": 64,
+    "address": {
+        "street": "Mark Keys",
+        "city": "South Tina",
+        "state": "Connecticut",
+        "zip": "50423"
+    },
+    "contact": {
+        "phone": "+1-833-972-5243x98798",
+        "servicePhone": "800313435"
+    },
+    "birthday": "1961-14-10",
+    "ip": "73.18.124.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm hotel material man doctor. Decide product politics successful major.\nOwner stock talk talk fine hot final across. Fast radio difference begin science court dinner. Imagine while protect also four.",
+        "bio": "Represent risk money eye heavy. Whole mean nothing work life series turn."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
